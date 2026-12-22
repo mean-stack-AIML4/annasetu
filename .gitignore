@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Build output and caches
+dist/
+out-tsc/
+.angular/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Editors
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
